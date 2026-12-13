@@ -2,3 +2,7 @@ baseURL = 'https://blog.ibqp.org/'
 locale = 'en-us'
 title = '''Darren Foong'''
 theme = 'etch'
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
