@@ -3,6 +3,18 @@ locale = 'en-us'
 title = '''Darren Foong'''
 theme = 'etch'
 
+[[menu.main]]
+  identifier = "linkedin"
+  name = "LinkedIn"
+  url = "https://www.linkedin.com/in/dcyfoong"
+  weight = 30
+
+[[menu.main]]
+  identifier = "x"
+  name = "X"
+  url = "https://x.com/dcyfoong"
+  weight = 40
+
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
