@@ -4,6 +4,12 @@ title = '''Darren Foong'''
 theme = 'etch'
 
 [[menu.main]]
+  identifier = "github"
+  name = "GitHub"
+  url = "https://github.com/darrenfoong"
+  weight = 20
+
+[[menu.main]]
   identifier = "linkedin"
   name = "LinkedIn"
   url = "https://www.linkedin.com/in/dcyfoong"
